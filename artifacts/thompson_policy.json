@@ -1,0 +1,25 @@
+{
+  "notice": "SIMULATED interactions only; not real campaign results.",
+  "algorithm": "Thompson sampling, Beta(1, 1) prior",
+  "ads": [
+    "Ad 0",
+    "Ad 1",
+    "Ad 2",
+    "Ad 3",
+    "Ad 4"
+  ],
+  "shown": [
+    81,
+    174,
+    701,
+    8547,
+    497
+  ],
+  "clicks": [
+    0,
+    7,
+    38,
+    683,
+    24
+  ]
+}

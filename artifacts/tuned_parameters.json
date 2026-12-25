@@ -1,0 +1,13 @@
+{
+  "Epsilon-greedy": {
+    "epsilon": 0.15
+  },
+  "UCB": {
+    "c": 0.1
+  },
+  "Test-then-commit": {
+    "trials": 50
+  },
+  "Thompson sampling": {},
+  "Random": {}
+}
