@@ -380,7 +380,7 @@ def slides():
 
     s = slide("Settings were chosen and tested on different seeds", "This is our equivalent of a train/test split. The same seed gives every strategy the same click draws, so comparisons are paired.")
     for x, h, body in ((0.6, "1. Tune", "200 seeds, 2,000 rounds. Eight values for each setting."), (4.74, "2. Freeze", f"epsilon = {eps}, c = {c}, {trials} trials per ad."),
-                       (8.88, "3. Test", "200 new seeds, 2,000 and 10,000 rounds, four scenarios.")):
+                       (8.88, "3. Test", "200 new seeds, up to 10,000 rounds, four scenarios.")):
         card(s, x, 1.6, 3.85, 1.65, h, body, dark=x > 8)
     picture(s, "tuning.png", 1.9, 3.5, 9.5, "Tuning regret for epsilon, c and trials per ad")
 
